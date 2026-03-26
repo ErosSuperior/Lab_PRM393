@@ -1,0 +1,21 @@
+# Tasks
+
+- [x] Planning & Setup
+    - [x] Analyze Lab 11 requirements
+    - [x] Create implementation plan
+    - [x] User approval of plan
+    - [x] Create initial Taskly App implementation (Model, Repository, UI)
+- [x] LAB 11.1: Unit Testing
+    - [x] Create `test/unit/task_model_test.dart`
+    - [x] Create `test/unit/task_repository_test.dart`
+- [x] LAB 11.2: Widget Testing
+    - [x] Create `test/widget/task_list_widget_test.dart`
+- [x] LAB 11.3: Navigation Testing
+    - [x] Create `test/widget/task_navigation_test.dart`
+- [x] LAB 11.4: Integration Testing & DevTools
+    - [x] Create `test/widget/task_integration_test.dart`
+    - [/] Perform DevTools debugging (manual report & screenshots)
+- [x] LAB 11.5: Final Consolidation
+    - [x] Organize test folders
+    - [x] Run all tests
+    - [x] Write Test Summary Document
